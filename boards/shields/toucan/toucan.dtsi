@@ -5,6 +5,11 @@
 #include <dt-bindings/zmk/matrix_transform.h>
 #include <physical_layouts.dtsi>
 
+/* Zephyr 4.1 removed CONFIG_NFCT_PINS_AS_GPIOS; P0.09/P0.10 are matrix columns */
+&uicr {
+    nfct-pins-as-gpios;
+};
+
 / {
     chosen {
         zmk,kscan = &kscan0;

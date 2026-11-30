@@ -10,7 +10,7 @@ manifest:
     - name: zmk
       remote: zmkfirmware
       import: app/west.yml
-      revision: v0.3
+      revision: 08a86e6690e06399334f8f52eca558ff12a09fbd # main 2026-11-28 (post zmk#3110)
     - name: zmk_driver_azoteq
       remote: beekeeb
       revision: main

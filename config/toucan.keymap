@@ -16,7 +16,8 @@
  *  Thumb combos: 36+37+38 = bluetooth_previous,
  *                39+40+41 = bluetooth_next,
  *                36+41 = switch_layer, 36..41 = bluetooth_clear,
- *                38+39 = dictate (Ctrl+Shift+Space).
+ *                38+39 = f5,
+ *                37+38 = dictate_left, 39+40 = dictate_right (Ctrl+Shift+Space).
  *
  *  BASE LAYER  (top = hold, bottom = tap)
  *  <x> straddles two keys: press both of them (any layer).
@@ -109,9 +110,23 @@
             require-prior-idle-ms = <150>;
         };
 
-        dictate {
-            bindings = <&kp LC(LS(SPACE))>;
+        f5 {
+            bindings = <&kp F5>;
             key-positions = <38 39>;
+            timeout-ms = <50>;
+            require-prior-idle-ms = <150>;
+        };
+
+        dictate_left {
+            bindings = <&kp LC(LS(SPACE))>;
+            key-positions = <37 38>;
+            timeout-ms = <50>;
+            require-prior-idle-ms = <150>;
+        };
+
+        dictate_right {
+            bindings = <&kp LC(LS(SPACE))>;
+            key-positions = <39 40>;
             timeout-ms = <50>;
             require-prior-idle-ms = <150>;
         };

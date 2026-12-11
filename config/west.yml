@@ -14,8 +14,5 @@ manifest:
     - name: zmk_driver_azoteq
       remote: beekeeb
       revision: main
-    - name: zmk-input-zoom
-      remote: beekeeb
-      revision: main
   self:
     path: config
